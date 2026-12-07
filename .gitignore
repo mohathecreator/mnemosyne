@@ -1,0 +1,25 @@
+# Umgebung und Caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+.env
+
+# Audio-Daten (biometrisch, nicht committen)
+/data/
+*.wav
+*.flac
+*.mp3
+*.m4a
+*.ogg
+
+# Modelle
+/models/
+*.pt
+*.onnx
+*.ckpt
+*.safetensors
