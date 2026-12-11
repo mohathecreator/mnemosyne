@@ -1,4 +1,4 @@
-# Umgebung und Caches
+# Environment and cache
 .venv/
 __pycache__/
 *.pyc
@@ -9,7 +9,7 @@ __pycache__/
 dist/
 .env
 
-# Audio-Daten (biometrisch, nicht committen)
+# Audio files
 /data/
 *.wav
 *.flac
@@ -17,7 +17,7 @@ dist/
 *.m4a
 *.ogg
 
-# Modelle
+# Models
 /models/
 *.pt
 *.onnx
